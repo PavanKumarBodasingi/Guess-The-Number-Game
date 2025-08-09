@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.parent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    gap: 54px;
+    background-image: url(https://img.freepik.com/premium-photo/white-jigsaw-puzzle-pattern-background_756748-68840.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 0;
+}
+h1{
+    font-size: 54px;
+}
+.user-box input{
+    padding: 6px 14px;
+    border: 1px solid gray;
+    border-radius: 3px;
+    outline: none;
+    font-size: 14px;
+}
+#user-input{
+    width: 342px;
+}
+#check{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+h2{
+    font-size: 35px;
+    color: rgb(2, 1, 3);
+}
+
